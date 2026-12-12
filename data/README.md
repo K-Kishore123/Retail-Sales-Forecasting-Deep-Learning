@@ -1,0 +1,1 @@
+Prepare `daily_sales.csv` with `date,sales` columns, one or more rows per date. The training script aggregates duplicate dates. Keep private business data out of Git; source and license public datasets appropriately.
